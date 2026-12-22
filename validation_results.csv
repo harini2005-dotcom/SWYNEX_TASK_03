@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal sensor input,NORMAL,NORMAL,PASS,Sensor value is within threshold
+T02,Missing sample,ERROR,ERROR,PASS,Missing input: sample_id
+T03,Out-of-range sensor value,ALERT,ALERT,PASS,Sensor value exceeds threshold
+T04,Negative sensor value,ERROR,ERROR,PASS,Negative values are not allowed
